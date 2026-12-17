@@ -16,20 +16,20 @@ With the provided clean CSV file, there are 24,399 rows and 29 columns. It does 
 These eligibility filters will be used in the analysis:
 
 The event has taken place from 1983 to 2023.
-2. Amateur.In-built is No, keeping pro builds.
-3. Aircraft.Category is Airplane.
+1. Amateur.In-built is No, keeping pro builds.
+2. Aircraft.Category is Airplane.
 
 Do not drop any row in which there is a missing value. Many irrelevant columns in the file contain missing values, and if you dropna on the table, you will lose all the rows. Rather, remove missing data for only the fields used for a specific operation.
 
 Cleaning steps:
 
-- Parse Event.Date as a date.
-- Apply conversion to injury count and number of.Extracts values from the engines; unparseable values are omitted.
-- Remove spaces and make Make and Model consistent.
-- Use a combined Make/Model label (Plane) to distinguish a model label shared by different manufacturers.
-- Use Weather.Condition.Wind categorized in groups, mostly VMC and IMC. Weather comparison is not provided for missing weather data.
-- Count the number of engines into 1 engine, 2 engines, and 3+ engines. Those comparisons will not include missing or zero counts; zero is considered invalid or unknown for this powered-airplane analysis.
-- The label "Destroyed" should be used for Aircraft.damage. The non-destroyed labels are known labels: Substantial, Minor, None. Any damage that is not covered or identified is not known and will not be considered in calculations of destruction rate.
+1.  Parse Event.Date as a date.
+2.  Apply conversion to injury count and number of.Extracts values from the engines; unparseable values are omitted.
+3.  Remove spaces and make Make and Model consistent.
+4.  Use a combined Make/Model label (Plane) to distinguish a model label shared by different manufacturers.
+5.  Use Weather.Condition.Wind categorized in groups, mostly VMC and IMC. Weather comparison is not provided for missing weather data.
+6.  Count the number of engines into 1 engine, 2 engines, and 3+ engines. Those comparisons will not include missing or zero counts; zero is considered invalid or unknown for this powered-airplane analysis.
+7.  The label "Destroyed" should be used for Aircraft.damage. The non-destroyed labels are known labels: Substantial, Minor, None. Any damage that is not covered or identified is not known and will not be considered in calculations of destruction rate.
 Make comparisons using at least 50 records of accidents for each Make. Maintain Make/Model types that have 10 or more records for model-level plots. These are screening levels and not a statistical significance.
 
 There are no missing values in the injury-count columns in the processed file. Reaffirm with the previous notebook a rule for imputing values before using them as counts. If blank is filled with zero, record this as an assumption as zero could be an unknown value.
@@ -81,7 +81,7 @@ The results of the engine-count was different for each occupancy group:
 Large: 2 engines, average of approximately 4.1% fatal/serious injury and 6.5% destruction. For the 3+ group the average was approximately 7.8% and 11.5% respectively, based on 37 accidents and 26 known damage outcomes. The 4 records of the 1-engine large group are not a good comparison to make.
 
  Limitations observed 
- 
+
 The file includes only accident data, and no data on total flights, flight hours, departures or fleet types. Can provide the results for an accident that has been recorded but cannot estimate the probability of an accident or overall operational safety based on the number of flights.
 
 Any relationship that exists between weather and engine count could be a function of aircraft size, purpose, phase of flight, operator, or severity of the accident. No differences are noted that indicate that one factor, alone, led to an outcome.
