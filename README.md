@@ -80,8 +80,8 @@ The results of the engine-count was different for each occupancy group:
 - Small: 1 engine had approximately 26.6% fatal/serious injury and 8.1% destruction, whereas 2 engines had approximately 34.0% and 19.3% respectively, and 3+ engines had approximately 18.2% and 16.7% respectively.
 Large: 2 engines, average of approximately 4.1% fatal/serious injury and 6.5% destruction. For the 3+ group the average was approximately 7.8% and 11.5% respectively, based on 37 accidents and 26 known damage outcomes. The 4 records of the 1-engine large group are not a good comparison to make.
 
- Interpretation and limitations
-
+ Limitations observed 
+ 
 The file includes only accident data, and no data on total flights, flight hours, departures or fleet types. Can provide the results for an accident that has been recorded but cannot estimate the probability of an accident or overall operational safety based on the number of flights.
 
 Any relationship that exists between weather and engine count could be a function of aircraft size, purpose, phase of flight, operator, or severity of the accident. No differences are noted that indicate that one factor, alone, led to an outcome.
@@ -90,4 +90,3 @@ The 20 person figure does not reflect on aircraft capacity. Crews are on standby
 Missing injury and weather and damage data may not be missing at random. Record any assumptions made during the imputation process and do not mix any missing values with zeros or False.
 
 The brief covers the years 1948 to 2023, but the cleaned file only covers up to 2022 and the analysis looks at the years 1983 onwards.
-
