@@ -80,15 +80,14 @@ The results of the engine-count was different for each occupancy group:
 - Small: 1 engine had approximately 26.6% fatal/serious injury and 8.1% destruction, whereas 2 engines had approximately 34.0% and 19.3% respectively, and 3+ engines had approximately 18.2% and 16.7% respectively.
 Large: 2 engines, average of approximately 4.1% fatal/serious injury and 6.5% destruction. For the 3+ group the average was approximately 7.8% and 11.5% respectively, based on 37 accidents and 26 known damage outcomes. The 4 records of the 1-engine large group are not a good comparison to make.
 
-Make and Model rankings can be used to narrow down candidates for further consideration, but cannot be considered final recommendations. A few small Makes have relatively low injury and destruction fractions. Comparisons of the large airplanes have fewer Makes and incompleteness of damage information. Very few accidents (10-20) can lead to uncertain model rankings.
-
  Interpretation and limitations
 
-Accident-only data: The file includes only accident data, and no data on total flights, flight hours, departures or fleet types. Can provide the results for an accident that has been recorded but cannot estimate the probability of an accident or overall operational safety based on the number of flights.
-Association does not imply causation: Any relationship that exists between weather and engine count could be a function of aircraft size, purpose, phase of flight, operator, or severity of the accident. No differences are noted that indicate that one factor, alone, led to an outcome.
-3. Occupancy proxy: The 20 person figure does not reflect on aircraft capacity. Crews are on standby and large aircraft with minimal passenger numbers can go into the ‘small group'.
-Missingness and imputation: Missing injury and weather and damage data may not be missing at random. Record any assumptions made during the imputation process and do not mix any missing values with zeros or False.
-The 50-record Make and 10-record Model thresholds are screening rules (Sample size). Discuss sample means and confidence intervals; just because one group has lower sample mean, that doesn't mean it is safer.
-Labels are not merged into one, and spaces and case are not normalized with the 6th generation of the model. For instance, there are a variety of labels for Boeing 737 variants. Mix them not before verifying that they are the same aircraft type.
+The file includes only accident data, and no data on total flights, flight hours, departures or fleet types. Can provide the results for an accident that has been recorded but cannot estimate the probability of an accident or overall operational safety based on the number of flights.
+
+Any relationship that exists between weather and engine count could be a function of aircraft size, purpose, phase of flight, operator, or severity of the accident. No differences are noted that indicate that one factor, alone, led to an outcome.
+
+The 20 person figure does not reflect on aircraft capacity. Crews are on standby and large aircraft with minimal passenger numbers can go into the ‘small group'.
+Missing injury and weather and damage data may not be missing at random. Record any assumptions made during the imputation process and do not mix any missing values with zeros or False.
+
 The brief covers the years 1948 to 2023, but the cleaned file only covers up to 2022 and the analysis looks at the years 1983 onwards.
 
